@@ -1,0 +1,6 @@
+1. sudo apt update
+2. sudo apt install nginx
+3. wget -O a.zip url link
+4. sudo apt install unzip
+5. unzip a.zip
+6. sudo cp -r . /var/www/html
